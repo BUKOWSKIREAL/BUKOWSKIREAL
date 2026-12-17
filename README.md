@@ -7,4 +7,6 @@ Building tools for coding agents, macOS, and NixOS. Currently working on LLM tra
 - **4th Place (Tied)**, Ubiquant LLM Inference Optimization Challenge
 - **Second Prize (Shanghai Division)**, China Undergraduate Mathematical Contest in Modeling (CUMCM)
 
-<img src="https://github-readme-stats.vercel.app/api?username=OpaqueToMe&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub Stats" width="480" />
+<a href="https://ghfind.com/u/OpaqueToMe">
+  <img src="https://ghfind.com/api/card/OpaqueToMe" alt="GitHub Roast" width="480" />
+</a>
